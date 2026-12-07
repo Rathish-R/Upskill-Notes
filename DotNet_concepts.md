@@ -707,4 +707,3 @@ A: Controllers should only handle HTTP concerns — routing, model binding, retu
 A: It signals the exception has been handled and should not propagate to other handlers. Returning `false` passes it to the next registered handler in the chain.
 ```
 
-That covers all three topics in full. See you next session!
